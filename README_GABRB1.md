@@ -141,7 +141,7 @@ A repeat-screening match also needs further validation. And a statistical relati
 
 The most important next step is to connect computational findings with biological evidence.
 
-## 12. What could researchers investigate next?
+## 11. What could researchers investigate next?
 
 There are several directions in which this project could grow:
 
@@ -153,7 +153,7 @@ There are several directions in which this project could grow:
 
 These steps would help determine whether GABRB1 has any meaningful connection to WNS outcomes.
 
-## 13. The bigger picture
+## 12. The bigger picture
 
 White-nose syndrome has had a major impact on bat populations, and understanding why some bats survive while others do not is an important research goal.
 
