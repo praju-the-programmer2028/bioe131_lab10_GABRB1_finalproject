@@ -131,20 +131,7 @@ If you want to use the optional analyses, add the corresponding reference librar
 
 The program should report any missing or incorrectly formatted inputs rather than silently continuing with incomplete data.
 
-## 10. What results does the program generate?
-
-Depending on which analyses are enabled, the program can produce:
-
-- `GABRB1_mutation_report.tsv` — a list of differences between the reference and simulated-mutant sequences.
-- `GABRB1_annotations.tsv` — genomic annotations associated with the analyzed region.
-- `GABRB1_mutation_feature_report.tsv` — a report connecting mutation positions with nearby genomic features.
-- `tc1_mariner_healthy/` and `tc1_mariner_mutant/` — optional RepeatMasker results.
-- `wns_survival_model_predictions.csv` — optional survival-model predictions.
-- `wns_survival_model_summary.txt` — optional statistical model summary.
-
-The optional output files will only be generated if those analyses are actually run.
-
-## 11. How should you interpret the results?
+## 10. How should you interpret the results?
 
 The results are a starting point for further investigation, not a final biological conclusion.
 
