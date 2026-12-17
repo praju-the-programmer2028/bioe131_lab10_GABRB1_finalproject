@@ -1,0 +1,18 @@
+#gtf-version 2.2
+#!genome-build Myoluc2.0
+#!genome-build-accession NCBI_Assembly:GCF_000147115.1
+#!annotation-source NCBI Myotis lucifugus Annotation Release 102
+NW_005871397.1	Gnomon	gene	24591	44495	.	+	.	gene_id "GABRB1"; db_xref "GeneID:102422029"; gbkey "Gene"; gene "GABRB1"; gene_biotype "protein_coding"; 
+NW_005871397.1	Gnomon	exon	24591	24612	.	+	.	gene_id "GABRB1"; transcript_id "XM_006101282.3"; db_xref "GeneID:102422029"; gbkey "mRNA"; gene "GABRB1"; model_evidence "Supporting evidence includes similarity to: 7 mRNAs, 2 Proteins"; product "gamma-aminobutyric acid type A receptor beta1 subunit"; exon_number "1"; 
+NW_005871397.1	Gnomon	exon	26792	26929	.	+	.	gene_id "GABRB1"; transcript_id "XM_006101282.3"; db_xref "GeneID:102422029"; gbkey "mRNA"; gene "GABRB1"; model_evidence "Supporting evidence includes similarity to: 7 mRNAs, 2 Proteins"; product "gamma-aminobutyric acid type A receptor beta1 subunit"; exon_number "2"; 
+NW_005871397.1	Gnomon	exon	27032	27184	.	+	.	gene_id "GABRB1"; transcript_id "XM_006101282.3"; db_xref "GeneID:102422029"; gbkey "mRNA"; gene "GABRB1"; model_evidence "Supporting evidence includes similarity to: 7 mRNAs, 2 Proteins"; product "gamma-aminobutyric acid type A receptor beta1 subunit"; exon_number "3"; 
+NW_005871397.1	Gnomon	exon	30068	30312	.	+	.	gene_id "GABRB1"; transcript_id "XM_006101282.3"; db_xref "GeneID:102422029"; gbkey "mRNA"; gene "GABRB1"; model_evidence "Supporting evidence includes similarity to: 7 mRNAs, 2 Proteins"; product "gamma-aminobutyric acid type A receptor beta1 subunit"; exon_number "4"; 
+NW_005871397.1	Gnomon	exon	43743	44495	.	+	.	gene_id "GABRB1"; transcript_id "XM_006101282.3"; db_xref "GeneID:102422029"; gbkey "mRNA"; gene "GABRB1"; model_evidence "Supporting evidence includes similarity to: 7 mRNAs, 2 Proteins"; product "gamma-aminobutyric acid type A receptor beta1 subunit"; exon_number "5"; 
+NW_005871397.1	Gnomon	CDS	24591	24612	.	+	0	gene_id "GABRB1"; transcript_id "XM_006101282.3"; db_xref "GeneID:102422029"; gbkey "CDS"; gene "GABRB1"; product "gamma-aminobutyric acid receptor subunit beta-1"; protein_id "XP_006101344.1"; exon_number "1"; 
+NW_005871397.1	Gnomon	CDS	26792	26929	.	+	2	gene_id "GABRB1"; transcript_id "XM_006101282.3"; db_xref "GeneID:102422029"; gbkey "CDS"; gene "GABRB1"; product "gamma-aminobutyric acid receptor subunit beta-1"; protein_id "XP_006101344.1"; exon_number "2"; 
+NW_005871397.1	Gnomon	CDS	27032	27184	.	+	2	gene_id "GABRB1"; transcript_id "XM_006101282.3"; db_xref "GeneID:102422029"; gbkey "CDS"; gene "GABRB1"; product "gamma-aminobutyric acid receptor subunit beta-1"; protein_id "XP_006101344.1"; exon_number "3"; 
+NW_005871397.1	Gnomon	CDS	30068	30312	.	+	2	gene_id "GABRB1"; transcript_id "XM_006101282.3"; db_xref "GeneID:102422029"; gbkey "CDS"; gene "GABRB1"; product "gamma-aminobutyric acid receptor subunit beta-1"; protein_id "XP_006101344.1"; exon_number "4"; 
+NW_005871397.1	Gnomon	CDS	43743	44081	.	+	0	gene_id "GABRB1"; transcript_id "XM_006101282.3"; db_xref "GeneID:102422029"; gbkey "CDS"; gene "GABRB1"; product "gamma-aminobutyric acid receptor subunit beta-1"; protein_id "XP_006101344.1"; exon_number "5"; 
+NW_005871397.1	Gnomon	start_codon	24591	24593	.	+	0	gene_id "GABRB1"; transcript_id "XM_006101282.3"; db_xref "GeneID:102422029"; gbkey "CDS"; gene "GABRB1"; product "gamma-aminobutyric acid receptor subunit beta-1"; protein_id "XP_006101344.1"; exon_number "1"; 
+NW_005871397.1	Gnomon	stop_codon	44082	44084	.	+	0	gene_id "GABRB1"; transcript_id "XM_006101282.3"; db_xref "GeneID:102422029"; gbkey "CDS"; gene "GABRB1"; product "gamma-aminobutyric acid receptor subunit beta-1"; protein_id "XP_006101344.1"; exon_number "5"; 
+###
