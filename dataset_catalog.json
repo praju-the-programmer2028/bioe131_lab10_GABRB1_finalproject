@@ -1,0 +1,41 @@
+{
+"apiVersion": "V2",
+"assemblies": [
+{
+  "files": [
+    {
+      "filePath": "data_summary.tsv",
+      "fileType": "DATA_TABLE",
+      "uncompressedLengthBytes": "397"
+    },
+    {
+      "filePath": "assembly_data_report.jsonl",
+      "fileType": "DATA_REPORT",
+      "uncompressedLengthBytes": "3069"
+    }
+  ]
+},{
+  "accession": "GCF_000147115.1",
+  "files": [
+    {
+      "filePath": "GCF_000147115.1/genomic.gbff",
+      "fileType": "GENBANK_FLAT_FILE",
+      "uncompressedLengthBytes": "2763509026"
+    },
+    {
+      "filePath": "GCF_000147115.1/GCF_000147115.1_Myoluc2.0_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "2061353956"
+    },
+    {
+      "filePath": "GCF_000147115.1/genomic.gff",
+      "fileType": "GFF3",
+      "uncompressedLengthBytes": "323197321"
+    },
+    {
+      "filePath": "GCF_000147115.1/genomic.gtf",
+      "fileType": "GTF",
+      "uncompressedLengthBytes": "398618779"
+    }
+  ]
+}]}
