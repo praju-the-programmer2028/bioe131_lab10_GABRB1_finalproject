@@ -100,11 +100,6 @@ The main analysis requires two FASTA files:
 - `healthy_GABRB1.fa` — the reference DNA sequence.
 - `GABRB1_simulated_mutant.fa` — the artificially modified sequence used for comparison.
 
-Additional files are only needed for optional analyses:
-
-- `tc1_mariner_reference.fa` — a reference library for the repeat-screening step.
-- `bat_wns_survival_data.csv` — bat-level data for the survival analysis.
-
 The survival dataset should include the following columns:
 
 - `survived`
