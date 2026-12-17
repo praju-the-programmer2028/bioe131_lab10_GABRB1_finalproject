@@ -1,4 +1,4 @@
-# Understanding GABRB1: The Genomic Investigation into Stress Response towards White-Nose Syndrome in Little Brown Bats
+# Understanding GABRB1: The Investigation into Stress Response towards White-Nose Syndrome in Little Brown Bats through Genetic Variation
 
 ## 1. What is this project about?
 
