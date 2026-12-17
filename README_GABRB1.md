@@ -2,7 +2,7 @@
 
 ## 1. What is this project about?
 
-White-nose syndrome (WNS) is a serious disease affecting bats, particularly those that hibernate. It is caused by a fungus called *Pseudogymnoascus destructans* (Pd), which grows on bats' skin during hibernation and can disrupt their normal hibernation patterns.
+White-nose syndrome (WNS) is a serious fungal disease affecting bats, particularly those that hibernate. It is caused by a fungus called *Pseudogymnoascus destructans* (Pd), which grows on bats' skin during hibernation and can disrupt their normal hibernation patterns.
 
 This project looks at a gene called **GABRB1** in the little brown bat (*Myotis lucifugus*). The goal is to explore whether differences in this gene might be worth investigating in relation to how bats respond to white-nose syndrome.
 
