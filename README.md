@@ -78,24 +78,11 @@ After reference verification, the script maps each sequence difference to a geno
 
 If RepeatMasker and a curated `tc1_mariner_reference.fa` library are available, the script can screen both FASTA sequences. A similarity hit does not prove that an element is intact, active, or mobile. RepeatMasker is off unless enabled in the script settings.
 
-### Step 6: Optional survival association analysis
-
-If a real bat-level dataset named `bat_wns_survival_data.csv` is supplied, the script can fit an exploratory logistic regression. The CSV must contain:
-
-- `survived` — 1 for survived, 0 for did not survive
-- `GABRB1_genotype` — observed genotype category
-- `WNS_exposed` — 1 for exposed, 0 for not exposed
-- `age`
-- `sex`
-- `population`
-
-Do not invent or simulate biological observations for this analysis. The script applies basic checks, including a minimum of 30 complete records, but that threshold does not establish that a study is adequately powered. An association is not evidence of causation.
-
-## 7. Why use a simulated mutation?
+## 6. Why use a simulated mutation?
 
 The simulated sequence is a test input that allows the comparison workflow to be checked using a known artificial difference. It is not a naturally observed bat variant and must not be described as evidence of improved survival, disease resistance, or a potential treatment.
 
-## 8. How to run the program
+## 7. How to run the program
 
 From the repository's top-level folder, run:
 
@@ -105,7 +92,7 @@ python code/GABRB1_analysis_revised.py
 
 The script locates the repository's `data/` folder relative to its own location, so it does not depend on a personal computer's absolute folder path. Confirm the accession and interval in the settings near the top of the script before interpreting genomic coordinates.
 
-## 10. Possible next research steps
+## 8. Possible next research steps
 
 - Confirm the reference assembly, accession, interval, and sequence orientation.
 - Analyze naturally observed, quality-controlled variants from appropriate bat populations.
