@@ -65,7 +65,7 @@ The simulated sequence is a test input that allows the comparison workflow to be
 From the repository's top-level folder, run:
 
 ```bash
-python code/GABRB1_analysis_revised.py
+python code/GABRB1_analysis.py
 ```
 
 The script locates the repository's `data/` folder relative to its own location, so it does not depend on a personal computer's absolute folder path. Confirm the accession and interval in the settings near the top of the script before interpreting genomic coordinates.
