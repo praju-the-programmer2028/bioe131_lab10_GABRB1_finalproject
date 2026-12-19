@@ -1,12 +1,10 @@
 # Understanding GABRB1 Variation: Investigating Stress Response to White-Nose Syndrome in Little Brown Bats
 
-## 1. Project overview
+## 1. Project Overview
 
 White-nose syndrome (WNS) is a fungal disease of hibernating bats caused by *Pseudogymnoascus destructans* (Pd). This project explores the **GABRB1** gene in the little brown bat (*Myotis lucifugus*) using computational genomic analysis.
 
-The workflow compares a reference GABRB1 DNA sequence with an artificially simulated sequence, identifies nucleotide differences, verifies the reference interval against NCBI, and examines annotated genomic features overlapping the region. Optional modules can screen for Tc1/mariner sequence similarity and explore genotype–survival associations if suitable real bat-level data are supplied.
-
-This is a hypothesis-generating project. It does not show that GABRB1 causes WNS resistance or that changing the gene would protect bats.
+The workflow compares a reference GABRB1 DNA sequence with an artificially simulated sequence, identifies nucleotide differences, verifies the reference interval against the real genome in NCBI database examining annotated genomic features that overlapping both regions. This is a hypothesis-generating project, not a proof of GABRB1's role in guaranteed WNS resistance.
 
 ## 2. Why GABRB1?
 
@@ -161,6 +159,3 @@ The script writes its results into `data/`:
 - Evaluate population structure, sample size, missing data, model assumptions, and confounding in any survival analysis.
 - Seek independent replication and biological validation before making claims about WNS resistance.
 
-## 12. Project statement
-
-This project explores GABRB1 variation in the little brown bat (*Myotis lucifugus*) through computational sequence comparison and genomic annotation. It compares a reference sequence with a simulated mutant, verifies the reference interval against NCBI, identifies sequence differences, and examines their genomic context. Optional modules support repeat-sequence screening and exploratory analysis of real survival data. The goal is to demonstrate a reproducible computational workflow and generate research questions—not to claim that GABRB1 explains WNS resistance or that a simulated mutation is a cure.
