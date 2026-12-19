@@ -19,27 +19,7 @@ GABRB1 encodes the beta-1 subunit of the GABA-A receptor, which participates in 
 - Do either sequences show similarity to a supplied Tc1/mariner reference library?
 - If suitable observed bat data are available, is genotype associated with survival after accounting for WNS exposure and other variables?
 
-
-### 4. Required files for the main analysis
-
-| File | Purpose |
-|---|---|
-| `data/healthy_GABRB1.fa` | Reference/healthy GABRB1 sequence used as the baseline |
-| `data/mutant_GABRB1_simulated.fa` | Artificially altered sequence compared with the reference |
-| `code/GABRB1_analysis_revised.py` | Python analysis workflow |
-
-### Annotation files
-
-| File | Purpose |
-|---|---|
-| `data/GABRB1.gtf` | GTF annotation records extracted from the source annotation file for the target scaffold and interval |
-| `data/GABRB1.gff` | GFF annotation records extracted from the source annotation file for the target scaffold and interval |
-
-The current Python script retrieves the GenBank reference record from NCBI and uses its GenBank feature annotations for the mutation-to-feature analysis. The local `GABRB1.gtf` and `GABRB1.gff` files are retained as accompanying annotation data; the current script does not parse those two files directly.
-
-The original genome-wide files (`genomic.gbff`, `genomic.gff`, and `genomic.gtf`) are not required in this repository. They are very large and should not be uploaded for this focused gene-region project.
-
-### How the gene-region annotation files were created
+### 4. How the gene-region annotation files were created
 
 The GFF and GTF files were made in the VS Code integrated terminal (the same commands also work in macOS Terminal) by filtering the original genome-wide `genomic.gff` and `genomic.gtf` files for scaffold `NW_005871397.1` and the GABRB1 interval, 24,591–44,495. This used `awk` to select annotation rows overlapping that region; it extracted the relevant rows and did not convert GFF into GTF or vice versa.
 
@@ -54,7 +34,7 @@ awk -F '\t' 'BEGIN {OFS="\t"} /^#/ {print; next} $1=="NW_005871397.1" && $4<=444
 ```
 
 
-## 6. How the analysis works
+## 5. How the analysis works
 
 ### Step 1: Read the FASTA files
 
@@ -82,7 +62,7 @@ If RepeatMasker and a curated `tc1_mariner_reference.fa` library are available, 
 
 The simulated sequence is a test input that allows the comparison workflow to be checked using a known artificial difference. It is not a naturally observed bat variant and must not be described as evidence of improved survival, disease resistance, or a potential treatment.
 
-## 7. How to run the program
+## 6. How to run the program
 
 From the repository's top-level folder, run:
 
@@ -92,7 +72,7 @@ python code/GABRB1_analysis_revised.py
 
 The script locates the repository's `data/` folder relative to its own location, so it does not depend on a personal computer's absolute folder path. Confirm the accession and interval in the settings near the top of the script before interpreting genomic coordinates.
 
-## 8. Possible next research steps
+## 7. Possible next research steps
 
 - Confirm the reference assembly, accession, interval, and sequence orientation.
 - Analyze naturally observed, quality-controlled variants from appropriate bat populations.
