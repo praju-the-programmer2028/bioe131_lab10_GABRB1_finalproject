@@ -62,8 +62,6 @@ If RepeatMasker and a curated `tc1_mariner_reference.fa` library are available, 
 
 The simulated sequence is a test input that allows the comparison workflow to be checked using a known artificial difference. It is not a naturally observed bat variant and must not be described as evidence of improved survival, disease resistance, or a potential treatment.
 
-## 6. How to run the program
-
 From the repository's top-level folder, run:
 
 ```bash
