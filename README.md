@@ -4,7 +4,7 @@
 
 White-nose syndrome (WNS) is a fungal disease of hibernating bats caused by *Pseudogymnoascus destructans* (Pd). This project explores the **GABRB1** gene in the little brown bat (*Myotis lucifugus*) using computational genomic analysis.
 
-The workflow compares a reference GABRB1 DNA sequence with an artificially simulated sequence, identifies nucleotide differences, verifies the reference interval against the real genome in NCBI database examining annotated genomic features that overlapping both regions. This is a hypothesis-generating project, not a proof of GABRB1's role in guaranteed WNS resistance.
+The workflow compares a reference GABRB1 DNA sequence with an artificially simulated sequence, identifies nucleotide differences, verifies the reference interval against the real genome in NCBI database examining annotated genomic features that overlap both regions. This is a hypothesis-generating project, not a proof of GABRB1's role in guaranteed WNS resistance.
 
 ## 2. Why GABRB1?
 
