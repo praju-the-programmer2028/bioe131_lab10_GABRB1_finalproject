@@ -19,23 +19,8 @@ GABRB1 encodes the beta-1 subunit of the GABA-A receptor, which participates in 
 - Do either sequences show similarity to a supplied Tc1/mariner reference library?
 - If suitable observed bat data are available, is genotype associated with survival after accounting for WNS exposure and other variables?
 
-## 4. Repository layout and actual input files
 
-The project is organized as follows:
-
-```text
-bioe131_lab10_GABRB1_finalproject/
-├── README.md
-├── code/
-│   └── GABRB1_analysis_revised.py
-└── data/
-    ├── healthy_GABRB1.fa
-    ├── mutant_GABRB1_simulated.fa
-    ├── GABRB1.gtf
-    └── GABRB1.gff
-```
-
-### Required files for the main analysis
+### 4. Required files for the main analysis
 
 | File | Purpose |
 |---|---|
@@ -69,7 +54,7 @@ awk -F '\t' 'BEGIN {OFS="\t"} /^#/ {print; next} $1=="NW_005871397.1" && $4<=444
 ```
 
 
-## 5. How the analysis works
+## 6. How the analysis works
 
 ### Step 1: Read the FASTA files
 
@@ -106,19 +91,9 @@ If a real bat-level dataset named `bat_wns_survival_data.csv` is supplied, the s
 
 Do not invent or simulate biological observations for this analysis. The script applies basic checks, including a minimum of 30 complete records, but that threshold does not establish that a study is adequately powered. An association is not evidence of causation.
 
-## 6. Why use a simulated mutation?
+## 7. Why use a simulated mutation?
 
 The simulated sequence is a test input that allows the comparison workflow to be checked using a known artificial difference. It is not a naturally observed bat variant and must not be described as evidence of improved survival, disease resistance, or a potential treatment.
-
-## 7. Software requirements
-
-Python 3 is required. Install the main Python packages with:
-
-```bash
-python -m pip install biopython pandas statsmodels
-```
-
-An internet connection is needed because the script retrieves the GenBank record from NCBI. RepeatMasker is a separate optional program and is needed only for the repeat-screening module.
 
 ## 8. How to run the program
 
@@ -130,28 +105,7 @@ python code/GABRB1_analysis_revised.py
 
 The script locates the repository's `data/` folder relative to its own location, so it does not depend on a personal computer's absolute folder path. Confirm the accession and interval in the settings near the top of the script before interpreting genomic coordinates.
 
-## 9. Output files
-
-The script writes its results into `data/`:
-
-| Output | Contents |
-|---|---|
-| `GABRB1_mutation_report.tsv` | Detected substitutions and mapped genomic coordinates |
-| `GABRB1_annotations.tsv` | GenBank feature segments overlapping the target interval |
-| `GABRB1_mutation_feature_report.tsv` | Mutations joined to overlapping annotation features |
-| `tc1_mariner_healthy/` and `tc1_mariner_mutant/` | Optional RepeatMasker output folders |
-| `wns_survival_model_predictions.csv` | Optional model estimates for supplied observations |
-| `wns_survival_model_summary.txt` | Optional logistic-regression summary and odds ratios |
-
-## 10. Interpreting results responsibly
-
-- A sequence difference is not automatically a disease-associated variant.
-- A simulated substitution is not a naturally occurring mutation.
-- An annotation overlap does not establish that a mutation changes gene function.
-- A repeat-library match does not establish an active transposable element.
-- A regression coefficient, odds ratio, or estimated probability is not proof of a causal effect or a guaranteed individual outcome.
-
-## 11. Possible next research steps
+## 10. Possible next research steps
 
 - Confirm the reference assembly, accession, interval, and sequence orientation.
 - Analyze naturally observed, quality-controlled variants from appropriate bat populations.
